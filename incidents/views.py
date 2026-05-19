@@ -1,6 +1,7 @@
 from django.contrib.auth.decorators import login_required
 from django.shortcuts import render, redirect
 from .models import Incident
+# Sistema actualizado por Jean
 
 @login_required(login_url='/accounts/login/')
 def home(request):
